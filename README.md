@@ -169,5 +169,6 @@ To update: edit any `.md` file, commit, and push — the site updates automatica
 - **Markdown renders live** — save the file, refresh the browser.
 - **`---` in publications.md** separates entries visually (the renderer removes the line).
 - **Bold your name** in every author list: `**Bingcong Li**`
+- **Highlight in green**: wrap text in `<strong class="highlight">…</strong>` (used for the recruiting line on the About page).
 - **Equal contribution**: use `**Bingcong Li**\*` (the `\*` renders as a literal asterisk).
 - The `*italic*` date line at the end of a mentoring entry is detected automatically and styled as a small gray date.

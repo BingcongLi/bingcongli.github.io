@@ -9,6 +9,12 @@ We have several projects available for ETH master’s students across a range of
 
 ## Teaching
 
+**Guest Lecture: Beyond Brute-Force Scaling**
+Optimization for Data Science, ETH Zürich, *Dec 2026*
+
+**Guest Lecture: Optimization for Gauge-Invariant Neural Networks**
+Optimization for Data Science, ETH Zürich, *Dec 2026*
+
 **Guest Lecture: Global Convergence in Nonconvex Optimization**
 Optimization for Data Science, ETH Zürich, *Fall 2025*
 

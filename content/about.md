@@ -9,4 +9,6 @@ I am currently a postdoctoral researcher at ETH Zürich working with [Prof. Niao
 
 Some of these ideas are further discussed in my [blog](https://bingcongli.github.io/bc.thoughts/).
 
+🎓 <strong class="highlight">I am looking for motivated students to join my group at HKU.</strong> Feel free to reach out.
+
 I enjoy cycling 🚴🏻 and gym training outside offices.

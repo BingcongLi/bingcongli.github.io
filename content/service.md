@@ -23,7 +23,8 @@ Zürich, July 2025. [[post](https://las.inf.ethz.ch/opttwoface)]
 
 ## Invited Talks
 
-**Scaling Large Efficiently for LLMs**
+**Scaling Large Efficiently for LLMs / Beyond Brute-Force Scaling**
+University of Edinburgh, hosted by Fengxiang He. *December 2026*
 [Swiss Optimization Symposium](https://swiss-opt.github.io/program/), Monte Verità, Ascona, Switzerland · *August 2026*
 The Chinese University of Hong Kong, Dept. of Information Engineering, *August 2026*
 The Chinese University of Hong Kong, Dept. of CSE, *July 2026*
