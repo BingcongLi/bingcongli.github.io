@@ -1,5 +1,6 @@
 # Recent News
 
+- **12/2026.** Going to Sydney for NeurIPS 2026. Feel free to come and chat!
 - **10/2026.** Two papers out: one on [test-time scaling](https://arxiv.org/abs/2610.08563) and one on [scaling modern MoE pretraining](https://arxiv.org/abs/2610.22353).
 - **09/2026.** Check out my blog on "[Scaling Almost Anything?](https://bingcongli.github.io/bc.thoughts/post-scaling-almost-anything.html)"
 - **09/2026.** Three papers accepted to NeurIPS 2026.
@@ -16,15 +17,15 @@
 - **10/2025.** A simplified version of [our result](https://arxiv.org/abs/2506.03133) is integrated into the ETH ODS course.
 - **10/2025.** Gave a talk at [AI Seminars](https://engineering.oregonstate.edu/EECS/research/AI-seminars) at Oregon State University.
 - **10/2025.** Hosted the Efficient LLMs Fine-tuning (ELF) Track at the [AI+X Summit](https://www.plusx.ai/) in Zürich.
+
+
+# Old News
+
 - **09/2025.** Talked about the power of weight normalization for fine-tuning LLMs at the [Quantitative Methods and Learning Research Seminar](https://www.unisg.ch/en/university/schools/school-of-economics-and-poltical-science-seps-hsg/research/quantitative-methods-and-learning/), Univ. of St Gallen.
 - **09/2025.** Three papers accepted to NeurIPS 2025.
 - **07/2025.** Talked about Riemannian optimization and its provable merits for fine-tuning LLMs at EUROPT 2025.
 - **06/2025.** Talked about "LoRA Surgery" at the [Efficient Machine Learning Reading Group](https://sites.google.com/view/efficientml).
 - **05/2025.** [ICML 2025] Transfer learning provably benefits RLHF. See our [paper](https://arxiv.org/abs/2502.19255v3).
-
-
-# Old News
-
 - **04/2025.** Talked about "Fine-tuning LLMs cost-efficiently" at Peking University.
 - **01/2025.** [ICLR 2025] We prove that [initialization exponentially impacts convergence of ScaledGD](https://arxiv.org/abs/2410.18965) on LoRA-type problems.
 - **12/2024.** Talked about "Architecture-Aware Optimization" at ELLIS UnConference.

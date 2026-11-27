@@ -54,6 +54,7 @@ ELLIS UnConference, Bad Teinach, Germany · *December 2024*
 ## Area Chair & Reviewer
 
 **Area Chair**
+- ICML 2027
 - ICLR 2027
 - NeurIPS 2026 Workshop on Foundations of LLM Post-Training in Changing Environments (FLLMPT)
 - NeurIPS 2026 Workshop on SLMs for Agentic Systems (SLM-Agents)
