@@ -30,6 +30,8 @@ Yudong Wei, Liang Zhang, **Bingcong Li**, Niao He.
 
 **Low-rank adaptation redux for large models.**
 **Bingcong Li**, Yilang Zhang, Georgios B. Giannakis.
+*IEEE Transactions on Signal Processing* (**T-SP**), 2026.
+***Overview paper**: T-SP publishes at most four per year.*
 *Half-day tutorial talk, **ICASSP** 2026.*
 *Tutorial talk, **MLSP** 2026.*
 [[Paper](https://arxiv.org/abs/2604.21905)][[Slides](https://drive.google.com/file/d/12z0gCypi_02OGbAugWSM3UkY7V7O5hpn/view?usp=sharing)]
@@ -40,6 +42,7 @@ Yudong Wei, Liang Zhang, **Bingcong Li**, Niao He.
 **Ancre: Adaptive neural connection reassignment for efficient depth scaling.**
 Yilang Zhang\*, **Bingcong Li**\*, Niao He, Georgios B. Giannakis.
 *Proc. of Neural Information Processing Systems* (**NeurIPS**), 2026.
+***Oral** at Agenthon Workshop, NeurIPS 2026.*
 [[Paper](https://arxiv.org/abs/2602.09009)][[Code](https://github.com/zhangyilang/ANCRe)]
 
 ---
