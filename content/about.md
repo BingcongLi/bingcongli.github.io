@@ -6,6 +6,7 @@ I am currently a postdoctoral researcher at ETH Zürich working with [Prof. Niao
 - **Training scaling** ||| Is larger always better? What principles govern efficient scaling across pretraining and post-training?
 - **Test-time scaling** ||| Is thinking longer always better? How should test-time compute be allocated for efficient reasoning?
 - **Agentic scaling** ||| Does scaling transfer beyond LLMs? How far can agentic computation carry it, and where are its limits?
+- **On-device scaling** ||| Must intelligence live in the cloud? How do the memory, latency, and energy limits of devices reshape scaling?
 
 Some of these ideas are further discussed in my [blog](https://bingcongli.github.io/bc.thoughts/).
 
