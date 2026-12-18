@@ -2,10 +2,6 @@
 
 ## Preprint
 
-**Rethinking routing exploration in modern mixture-of-experts.**
-**Bingcong Li**, Hao Ma, Michael Muehlebach, Niao He, Yi Ma.
-[[Paper](https://arxiv.org/abs/2610.22353)][[Code](https://github.com/BingcongLi/MirrorMoE/tree/main)]
-
 **Adaptive power sampling for LLM reasoning.**
 Bingnan Xiao, Chenhao Yang, **Bingcong Li**\*, Wei Ni, Xin Wang\*.
 [[Paper](https://arxiv.org/abs/2610.08563)]
@@ -38,6 +34,13 @@ Yudong Wei, Liang Zhang, **Bingcong Li**, Niao He.
 
 
 ## Conference Papers
+
+**Rethinking routing exploration in modern mixture-of-experts.**
+**Bingcong Li**, Hao Ma, Michael Muehlebach, Niao He, Yi Ma.
+*Proc. of Intl. Conf. on Learning Representations* (**ICLR**), 2027.
+[[Paper](https://arxiv.org/abs/2610.22353)][[Code](https://github.com/BingcongLi/MirrorMoE/tree/main)]
+
+---
 
 **Ancre: Adaptive neural connection reassignment for efficient depth scaling.**
 Yilang Zhang\*, **Bingcong Li**\*, Niao He, Georgios B. Giannakis.

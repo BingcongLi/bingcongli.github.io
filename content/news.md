@@ -1,9 +1,9 @@
 # Recent News
 
+- **12/2026.** Shared experts make MoE routing less exploratory! Our [MirrorMoE](https://arxiv.org/abs/2610.22353) resolves this and is accepted to ICLR 2027.
 - **12/2026.** Our paper [Ancre](https://arxiv.org/abs/2602.09009) will be presented as an oral at the NeurIPS 2026 [Agenthon workshop](https://www.agenthon.net/).
 - **12/2026.** "[Low-Rank Adaptation Redux for Large Models](https://arxiv.org/abs/2604.21905)" is accepted to IEEE Transactions on Signal Processing as an overview paper (TSP publishes at most four per year).
 - **12/2026.** Going to Sydney for NeurIPS 2026. Feel free to come and chat!
-- **10/2026.** Two papers out: one on [test-time scaling](https://arxiv.org/abs/2610.08563) and one on [scaling modern MoE pretraining](https://arxiv.org/abs/2610.22353).
 - **09/2026.** Check out my blog on "[Scaling Almost Anything?](https://bingcongli.github.io/bc.thoughts/post-scaling-almost-anything.html)"
 - **09/2026.** Three papers accepted to NeurIPS 2026.
 - **09/2026.** Our optimizer [Muown](https://arxiv.org/abs/2605.10797) is used in mid-training of [MiMo-V2.6](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/blob/main/MiMo_V2_6_technical_report.pdf).
