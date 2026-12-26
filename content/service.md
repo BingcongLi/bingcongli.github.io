@@ -6,6 +6,8 @@ IEEE International Conference on Acoustics, Speech, and Signal Processing, [[pos
 Barcelona, Spain, May 2026. 
 IEEE International Workshop on Machine Learning for Signal Processing, [[post](https://neuroneural.net/mlsp2026schedule/)]
 Atlanta, USA, Sept 2026. 
+IEEE Statistical Signal Processing Workshop,
+Annecy, France, June 2027. 
 
 ## Workshop Organizing
 

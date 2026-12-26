@@ -117,12 +117,12 @@ To update it, open `index.html` and find this block (~line 330):
 ```html
 <div class="sidebar-name">Bingcong Li</div>
 <div class="sidebar-title">
-  Postdoctoral Researcher<br>
-  Dept. of Computer Science<br>
-  ETH Zürich
+  Assistant Professor<br>
+  School of Computing and Data Science<br>
+  The University of Hong Kong
 </div>
 <div class="sidebar-contact">
-  <a href="mailto:...">bingcong.li[@]inf.ethz.ch</a><br>
+  <a href="mailto:...">bcli[@]hku.hk</a><br>
   ...
 </div>
 ```

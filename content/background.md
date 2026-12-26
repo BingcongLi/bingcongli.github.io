@@ -1,8 +1,12 @@
 ## Education & Experience
 
+**Assistant Professor, The University of Hong Kong**
+School of Computing and Data Science
+*Jan 2027 – Present*
+
 **Postdoctoral Researcher, ETH Zürich,** 
 Dept. of Computer Science
-*Jan 2024 – Present*
+*Jan 2024 – Dec 2026*
 
 **Applied Scientist Intern, Amazon Web Services**
 Manager: Shuai Zheng · Mentor: Parameswaran Raman

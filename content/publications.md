@@ -30,6 +30,7 @@ Yudong Wei, Liang Zhang, **Bingcong Li**, Niao He.
 ***Overview paper**: T-SP publishes at most four per year.*
 *Half-day tutorial talk, **ICASSP** 2026.*
 *Tutorial talk, **MLSP** 2026.*
+*Tutorial talk, **SSP** 2027.*
 [[Paper](https://arxiv.org/abs/2604.21905)][[Slides](https://drive.google.com/file/d/12z0gCypi_02OGbAugWSM3UkY7V7O5hpn/view?usp=sharing)]
 
 
